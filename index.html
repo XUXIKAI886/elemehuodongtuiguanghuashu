@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>饿了么活动推广专业话术 - 呈尚策划</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #0089FF;
+            --secondary-color: #006EDD;
+            --accent-color: #3AA1FF;
+            --text-dark: #2C3E50;
+            --text-light: #7F8C8D;
+            --bg-light: #E8F4FF;
+            --bg-white: #FFFFFF;
+            --border-color: #D0E7FF;
+            --shadow-sm: 0 2px 8px rgba(0,137,255,0.1);
+            --shadow-md: 0 4px 16px rgba(0,137,255,0.15);
+            --shadow-lg: 0 8px 32px rgba(0,137,255,0.2);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            line-height: 1.8;
+            color: var(--text-dark);
+            background: linear-gradient(135deg, #E8F4FF 0%, #F0F9FF 50%, #FFFFFF 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        /* 头部样式 */
+        .header {
+            background: linear-gradient(135deg, #0089FF 0%, #3AA1FF 50%, #006EDD 100%);
+            color: white;
+            padding: 3rem 0;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.15)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .brand-logo {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 0.8rem;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            letter-spacing: 2px;
+            animation: fadeInDown 0.6s ease-out;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            font-weight: 300;
+            letter-spacing: 1px;
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* 导航栏 */
+        .nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.2rem 0;
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 140px;
+            z-index: 999;
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--bg-light);
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            justify-content: center;
+        }
+
+        .nav-item {
+            padding: 0.6rem 1.8rem;
+            background: linear-gradient(135deg, #E8F4FF 0%, #F0F9FF 100%);
+            border-radius: 25px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+            transition: left 0.5s;
+        }
+
+        .nav-item:hover::before {
+            left: 100%;
+        }
+
+        .nav-item:hover {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            border-color: var(--secondary-color);
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,137,255,0.3);
+            color: white;
+        }
+
+        /* 主内容区 */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem 2rem;
+        }
+
+        /* 章节卡片 */
+        .section-card {
+            background: var(--bg-white);
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--shadow-md);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color), var(--secondary-color));
+        }
+
+        .section-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-color);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid;
+            border-image: linear-gradient(90deg, var(--primary-color), var(--accent-color)) 1;
+            position: relative;
+        }
+
+        .subsection-title {
+            font-size: 1.4rem;
+            color: var(--text-dark);
+            margin: 2rem 0 1.5rem;
+            font-weight: 700;
+            padding-left: 1rem;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        /* 话术卡片 */
+        .script-card {
+            background: linear-gradient(135deg, #F0F9FF 0%, #E8F4FF 100%);
+            border-left: 5px solid var(--primary-color);
+            padding: 1.8rem;
+            margin-bottom: 1.5rem;
+            border-radius: 12px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 8px rgba(0,137,255,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .script-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle, rgba(0,137,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .script-card:hover {
+            background: linear-gradient(135deg, #E0F2FF 0%, #D0E7FF 100%);
+            border-left-color: var(--secondary-color);
+            transform: translateX(8px);
+            box-shadow: 0 4px 16px rgba(0,137,255,0.2);
+        }
+
+        .script-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .script-title::before {
+            content: "💬";
+            margin-right: 0.8rem;
+            font-size: 1.4rem;
+            animation: bounce 2s infinite;
+        }
+
+        .script-content {
+            color: var(--text-dark);
+            line-height: 1.9;
+            text-align: justify;
+            position: relative;
+            z-index: 1;
+        }
+
+        .script-content strong {
+            color: var(--secondary-color);
+            font-weight: 700;
+        }
+
+        /* 页脚 */
+        .footer {
+            background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color), var(--secondary-color));
+        }
+
+        .footer-brand {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .footer-text {
+            opacity: 0.85;
+            line-height: 1.8;
+        }
+
+        /* 动画效果 */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-5px);
+            }
+        }
+
+        /* 滚动动画 */
+        .section-card {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .header {
+                padding: 2rem 0;
+            }
+
+            .header-content {
+                padding: 0 1rem;
+            }
+
+            .brand-logo {
+                font-size: 1.8rem;
+                letter-spacing: 1px;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .nav {
+                top: 100px;
+                padding: 0.8rem 0;
+            }
+
+            .nav-content {
+                padding: 0 1rem;
+                gap: 0.5rem;
+            }
+
+            .nav-item {
+                padding: 0.5rem 1.2rem;
+                font-size: 0.85rem;
+            }
+
+            .container {
+                padding: 0 1rem 1rem;
+                margin: 1rem auto;
+            }
+
+            .section-card {
+                padding: 1.8rem;
+                margin-bottom: 2rem;
+                border-radius: 12px;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .subsection-title {
+                font-size: 1.2rem;
+                margin: 1.5rem 0 1rem;
+            }
+
+            .script-card {
+                padding: 1.3rem;
+                margin-bottom: 1.2rem;
+            }
+
+            .script-title {
+                font-size: 1.05rem;
+            }
+
+            .script-content {
+                font-size: 0.95rem;
+                line-height: 1.7;
+            }
+
+            .footer {
+                padding: 2rem 1rem;
+            }
+
+            .footer-brand {
+                font-size: 1.4rem;
+            }
+        }
+
+        /* 回到顶部按钮 */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: var(--shadow-md);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+            z-index: 1000;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            background: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
+        }
+
+        .back-to-top.show {
+            display: flex;
+        }
+
+        /* 平滑滚动 */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <script>
+        // 回到顶部功能
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</head>
+<body>
+    <!-- 头部 -->
+    <header class="header">
+        <div class="header-content">
+            <div class="brand-logo">🎯 呈尚策划</div>
+            <div class="subtitle">饿了么活动推广专业话术手册</div>
+        </div>
+    </header>
+
+    <!-- 导航栏 -->
+    <nav class="nav">
+        <div class="nav-content">
+            <a href="#section-1" class="nav-item">店铺满减</a>
+            <a href="#section-2" class="nav-item">减配送费</a>
+            <a href="#section-3" class="nav-item">新客立减</a>
+            <a href="#section-4" class="nav-item">集点返券</a>
+            <a href="#section-5" class="nav-item">下单返券</a>
+            <a href="#section-6" class="nav-item">精准营销</a>
+            <a href="#section-7" class="nav-item">斗金推广</a>
+            <a href="#section-8" class="nav-item">推广魔方</a>
+            <a href="#section-9" class="nav-item">活动组合</a>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container">
+
+        <!-- 第一章:店铺满减活动话术 -->
+        <section id="section-1" class="section-card">
+            <h2 class="section-title">一、店铺满减活动话术</h2>
+
+            <h3 class="subsection-title">1. 三档满减策略设置</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:新店起步阶段</div>
+                <div class="script-content">老板,我们分析了您店铺目前的数据,建议先从基础满减开始。咱们可以这样设置:<strong>满20减3、满35减6、满50减10</strong>,这三档满减覆盖了大部分顾客的消费区间。您现在客单价在28块左右,这个设置能让大部分顾客享受到优惠,同时也能引导一部分人往上凑单。我们已经在后台准备好方案了,您看这样可以吗?</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:竞争激烈商圈</div>
+                <div class="script-content">从您商圈的情况看,周边几家店满减力度都挺大的。我们建议您的满减要稍微有点竞争力,比如<strong>满25减5、满40减9、满60减15</strong>。这个力度在商圈里能排到前三,关键是第一档25块的门槛比较低,快餐品类很多顾客就是二三十块的单,这样能直接提升转化率。我们测算过,这个满减设置能让您的进店转化率提升15-20个百分点。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:客单价提升需求</div>
+                <div class="script-content">老板,您店现在客单价30块,我们建议用满减往上拉一拉。可以设置<strong>满30减5、满50减10、满80减18</strong>,您看第一档刚好卡在您的平均客单价上,能让顾客感觉到实惠。第二档50块是个心理价位,很多顾客会主动凑到这个数。第三档80块虽然门槛高,但优惠力度也大,能吸引多人拼单或者家庭订单。我们分析过类似店铺的数据,这种设置能让客单价提升20%左右。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:稳定经营期优化</div>
+                <div class="script-content">您店铺现在经营比较稳定了,满减可以做得更精细一些。我们根据后台数据看到,您有35%的顾客消费在25-35块之间,40%在35-50块之间,剩下25%在50块以上。建议满减设置成<strong>满28减4、满42减8、满65减15</strong>,这样能精准覆盖您的主力消费人群。这个设置看起来档位有点特别,但其实是根据您店铺的实际消费数据来的,能让更多顾客刚好踩到优惠档位。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:节假日促销调整</div>
+                <div class="script-content">这周末端午节,建议咱们把满减力度临时加大一点。平时您是满30减5、满50减10,节假日可以调成<strong>满30减7、满50减14、满80减20</strong>。节假日大家消费意愿强,单量会明显增加,这时候加大满减力度,既能抢到更多单,也能趁机把客单价拉上去。我们已经准备好了节日版的满减方案,等节日结束再换回日常的设置,这样既能抓住节日红利,也不会让日常利润受太大影响。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 满减系数优化话术</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:满减系数概念解释</div>
+                <div class="script-content">老板,饿了么有个"满减系数"的算法,简单说就是您的满减力度会直接影响排名。系数计算公式是您出的优惠金额除以顾客实付金额,比如满30减6,系数就是6÷24=0.25,也就是<strong>25%的优惠力度</strong>。系数越高,平台给您的排名加权就越大。我们看您现在的满减系数在18%左右,商圈平均是22%,建议您稍微调高一点,排名能往前提不少。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:竞争排名提升建议</div>
+                <div class="script-content">从排名算法看,您现在满减系数比商圈平均水平低了4个点,这直接影响了曝光量。建议您把主力档位的满减力度从满40减6调到<strong>满40减8</strong>,系数从18.75%提升到25%,这样能明显改善排名。您不用担心成本,我们算过,虽然单均多出2块满减,但订单量预计能增加25-30%,总体上是划算的。我们正在优化这个设置,预计能让您在商圈排名提升5-8个位次。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:成本控制下的系数平衡</div>
+                <div class="script-content">老板,您担心满减成本的问题我理解。我们可以采用<strong>"高系数+高门槛"</strong>的策略,比如设置满60减18,系数达到30%,但门槛提到60块。这样看起来优惠力度很大,系数也高,排名能靠前,但实际上因为门槛高,能凑到这个档位的顾客比例不会特别多,您的总体满减成本反而能控制住。我们测算过,这种设置能让您的曝光量提升,同时单均满减成本控制在4-5块之间。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:分时段系数策略</div>
+                <div class="script-content">建议您分时段设置不同的满减系数。比如午晚高峰11-13点、17-19点,用高系数抢排名,<strong>满30减8(系数27%)</strong>;其他时段可以用常规系数,满30减5(系数20%)。高峰期流量大,多花点满减成本值得,因为这时候转化率也高。非高峰时段流量本来就少,用常规满减保持基本竞争力就行。我们已经在研究您店铺的时段数据,准备给您配置这个分时段满减方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:新店冷启动高系数策略</div>
+                <div class="script-content">您这是新店,前期必须用高满减系数快速冲起来。建议您第一周设置<strong>满25减8、满40减13、满60减20</strong>,主力档40减13的系数达到32.5%,这个力度在新店里算很有竞争力的。虽然看起来满减成本高,但新店前期最重要的是冲单量、冲评价、积累用户,等店铺起来以后再逐步降低满减力度。我们正在给您配置这个新店冲刺方案,预计两周内能让您的日单量达到50单以上。</div>
+            </div>
+
+            <h3 class="subsection-title">3. 虚设门槛策略话术</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:虚设门槛概念讲解</div>
+                <div class="script-content">老板,"虚设门槛"是个技巧,就是设置一个看起来有点高但其实很容易够到的门槛。比如您客单价30块,设置<strong>满32减6</strong>,顾客看到就差2块就能减6块,会主动加菜凑单。这个32块的门槛就是"虚设"的,因为大部分顾客本来就能消费到28-30块,再凑2块很容易。我们分析过数据,这种虚设门槛能让客单价提升18%左右,同时顾客感觉占了便宜,满意度也高。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:客单价提升实战应用</div>
+                <div class="script-content">从您后台数据看,70%的订单集中在25-32块之间,平均28块。建议您把第一档满减设置在<strong>满33减7</strong>,刚好比大部分人的消费金额高一点点。顾客看到就差几块钱就能省7块,肯定会加个小菜或者饮料凑单。这样既提升了客单价,满减系数也上去了(7÷26=27%),对排名也有帮助。我们测算过,这个设置能让您的客单价从28块提升到35块左右。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:多档虚设组合策略</div>
+                <div class="script-content">建议您用阶梯式虚设门槛。第一档<strong>满28减5</strong>(您平均客单价30,这个很容易达到),第二档<strong>满48减11</strong>(凑到48只需要加18块,很多顾客会冲),第三档<strong>满78减20</strong>(适合多人拼单)。您看这三个档位,28、48、78,都是精心设计的,比常见的30、50、80稍微低一点,让顾客感觉"就差一点点"。我们已经在优化这个方案,预计能让您的满减核销率提升30%以上。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:品类特性匹配门槛</div>
+                <div class="script-content">您是快餐品类,单价本来就不高,虚设门槛要设计得更细。建议主力档设置在<strong>满26减5</strong>,26这个数字很巧妙,一份主餐18-20块,加个小菜或饮料6-8块,刚好够到26。顾客点餐的时候系统会提示"再加6块可减5块",这个提示很容易促成凑单。我们看过很多快餐店的数据,这种紧贴客单价的虚设门槛,凑单成功率能达到65%以上。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:心理价位卡位策略</div>
+                <div class="script-content">我们建议您利用"心理价位"来设置虚设门槛。比如49、69、89这种数字,顾客感觉比50、70、90便宜,但其实就差1块钱。您可以设置<strong>满49减12、满69减18</strong>,顾客看到"40多块就能减12",感觉力度很大,实际上49块的门槛并不低。这种设置既能提升客单价,又能让顾客感觉占便宜,还能提高满减系数帮助排名。我们正在根据您的菜品价格结构,设计一套完整的心理价位满减方案。</div>
+            </div>
+        </section>
+
+        <!-- 第二章:减配送费活动话术 -->
+        <section id="section-2" class="section-card">
+            <h2 class="section-title">二、减配送费活动话术</h2>
+
+            <h3 class="subsection-title">1. 根据客单价设置减配策略</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:低客单价快餐品类(20元以下)</div>
+                <div class="script-content">老板,您这种快餐品类客单价在15-18块左右,配送费对顾客的下单决策影响特别大。建议您设置<strong>减3元配送费</strong>,这样3公里内的顾客基本能显示"免配送费",这个标签在列表页特别显眼,能明显提升点击率。我们分析过同品类店铺的数据,开启减配后进店转化率能提升30%以上。您看要不要先试一周,看看效果?</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:中客单价品类(20-50元)</div>
+                <div class="script-content">从您店铺的数据看,客单价在35块左右,属于中等消费。建议减配设置<strong>5-6元</strong>,这个力度能覆盖大部分商圈内的配送费。关键是减配能让您获得平台的专属流量和标签,在商圈列表里会有"减配送费"的标识,这对提升曝光很有帮助。我们测算过,减配虽然会增加一些成本,但订单量提升20-25%后,整体收入是增长的。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:高客单价品类(50元以上)</div>
+                <div class="script-content">您这种火锅甜品品类,客单价高配送范围也大,远距离的配送费能到十几块。建议您减配设置<strong>15元</strong>,虽然看起来出资多,但您的客单价摆在那,15块的减配占比也就20%左右。关键是能把远距离的顾客也吸引过来,扩大您的服务半径。我们看过类似店铺的案例,开启高额减配后,3-5公里的远距离订单占比能从15%提升到30%以上。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:精准卡位策略</div>
+                <div class="script-content">老板,您现在配送费设置是3块起步,每公里加1块。建议减配设置成<strong>减4元</strong>,这样能精准覆盖3-4公里的顾客,他们原本配送费是6-7块,减完后只要2-3块,这个价格很有吸引力。比一刀切减3块或5块更精准,既能扩大配送范围,成本也控制得住。我们已经在优化您的减配方案,预计能让有效配送范围扩大1-1.5公里。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:竞争对手分析匹配</div>
+                <div class="script-content">从您商圈的情况看,周边5家同品类店铺有3家开了减配,力度在4-6元之间。建议您减配设置<strong>6元</strong>,刚好能在竞争中占据优势。现在配送费是影响顾客选店的重要因素,您不开减配的话,在列表页就直接输了。我们测算过,开启6元减配后,您在商圈列表的排名能提升8-12个位次,曝光量会有明显改善。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 根据营业时间设置减配策略</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:分时段减配基础概念</div>
+                <div class="script-content">老板,饿了么在21点到早上6点这个时段,平台会对配送费加收2块的夜间服务费。建议您针对不同时段设置不同的减配力度。白天6-21点<strong>减3元</strong>就够了,晚上21点-早上6点建议<strong>减5元</strong>,这样能抵消掉夜间加价,保持您的竞争力。我们正在帮您配置这个分时段减配方案,让您在夜宵时段也能保持订单量。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:夜宵时段竞争策略</div>
+                <div class="script-content">您店铺营业到凌晨2点,夜宵市场其实挺大的。但问题是夜间配送费高,很多顾客会因为配送费放弃下单。建议您21点后把减配力度从白天的3元加到<strong>5元</strong>,这样夜间的配送费优势就体现出来了。我们看过您的时段数据,晚上10点到凌晨1点这个时段需求量其实不小,用高一点的减配力度能把这部分单量抢过来。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:午晚高峰减配调整</div>
+                <div class="script-content">建议您在午晚高峰时段(11-13点、17-19点)把减配力度适当降低,比如从全天减5元调成高峰时段<strong>减3元</strong>。因为高峰期需求旺盛,顾客对配送费的敏感度相对较低,您没必要在高峰期给太高的减配。把减配成本省下来,用在非高峰时段吸引流量,这样整体性价比更高。我们已经在分析您的时段订单分布,准备给您做个精细化的分时段方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:深夜档差异化策略</div>
+                <div class="script-content">您看商圈里大部分店铺晚上11点就关门了,您营业到凌晨,这是优势。建议您深夜档(23点-凌晨6点)用超高减配力度,比如<strong>减8元</strong>,把深夜的配送费降到最低。这个时段愿意点外卖的顾客对配送费特别敏感,您用高减配力度基本能垄断这个时段的流量。虽然深夜单量不会特别多,但这些订单的竞争小、利润空间大,值得用高减配去抢。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:淡旺季时段动态调整</div>
+                <div class="script-content">建议您根据淡旺季动态调整分时段减配。比如现在是淡季,下午2-5点这个时段特别冷清,可以把这个时段的减配力度加大到<strong>7元</strong>,用超高的配送费优势去吸引流量。到了旺季或者节假日,这个时段的减配可以降回3-4元。我们会持续监控您的时段数据,根据实际情况给您及时调整减配策略,确保每个时段的投入产出比都最优。</div>
+            </div>
+        </section>
+
+        <!-- 第三章:新客立减活动话术 -->
+        <section id="section-3" class="section-card">
+            <h2 class="section-title">三、新客立减活动话术</h2>
+
+            <h3 class="subsection-title">1. 新店快速冷启动场景</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:新店零单突破策略</div>
+                <div class="script-content">老板,您这是新店,现在最关键的是快速突破零单,积累第一批用户和评价。建议您开启新客立减活动,力度设置大一点,比如<strong>新客立减15元</strong>,门槛设置低一些,满25就可以用。这样新客下单基本不花什么钱或者只花十几块,试错成本低,转化率会特别高。我们看过很多新店的数据,前两周用高额新客立减,能快速积累50-100个基础订单和评价。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:新店平台流量扶持</div>
+                <div class="script-content">您店铺刚开业,饿了么对新店有流量扶持期,这个时候开启新客立减能获得更多曝光。平台会把您的店铺优先推荐给周边的新客,新客立减的标签会直接显示在列表页,吸引力很强。建议您新客立减设置<strong>10-12元</strong>,配合新店流量扶持,前一周能快速起量。我们正在帮您优化新店的活动组合,预计能让您在开业两周内日单量达到30-40单。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:新店口碑积累策略</div>
+                <div class="script-content">老板,新店最需要的就是积累口碑和评价。建议您用新客立减吸引第一批尝鲜用户,力度设置在<strong>12-15元</strong>,让新客几乎是白吃或者很便宜就能体验您的产品。只要您的出品质量好,这批新客的好评率会很高,而且很多人会转化成回头客。我们分析过,新店前期用高额新客立减,虽然单均亏一点,但换来的评价和复购价值远超这个成本。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:新店竞争破局方案</div>
+                <div class="script-content">您这个商圈竞争挺激烈的,新店进来不容易。建议您新客立减设置得比周边店铺都高,比如别人8-10元,您设置<strong>15元</strong>,直接在优惠力度上形成碾压。新客看到您的店优惠这么大,很容易被吸引过来尝试。只要您的产品和服务不差,这批新客会有相当比例转化成老客。我们正在分析商圈的新客立减数据,准备给您制定一个有竞争力的新客获取方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:新店持续拉新节奏</div>
+                <div class="script-content">建议您新店前一个月持续开启新客立减,但力度要分阶段。第一周最猛,新客立减<strong>15元</strong>,快速破零;第二周降到<strong>12元</strong>,保持吸引力;第三第四周降到<strong>8-10元</strong>,逐步过渡到正常经营。这种阶梯式的新客立减策略,既能在冷启动期快速起量,又不会让您长期承担太高的新客成本。我们会根据您每周的数据表现,及时调整新客立减的力度。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 拓展新客源场景</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:老店拉新困境突破</div>
+                <div class="script-content">老板,您店铺开了大半年了,现在主要是老客在支撑,新客增长比较慢。建议您重新开启新客立减活动,力度可以设置<strong>8-10元</strong>,门槛不要太高,满30就能用。虽然您不是新店了,但商圈一直在进新人,学生、上班族流动性都挺大的,用新客立减能持续吸引这些新客源。我们测算过,老店开启新客立减后,新客占比能从15%提升到30%左右。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:商圈新客流量争夺</div>
+                <div class="script-content">从您商圈的数据看,每个月都有大量新客在找店。您不开新客立减的话,这些新客就被别人抢走了。建议您长期保持一个基础的新客立减活动,比如<strong>新客减8元</strong>,不需要太高,但要持续开着。这样新客在选店的时候,看到您有新客优惠,会增加选择您的概率。我们分析过,长期保持新客立减的店铺,新客获取成本比临时开活动要低30%左右。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:平台新用户增长红利</div>
+                <div class="script-content">老板,饿了么最近在您这个区域做推广,新用户增长挺快的。这时候您开启新客立减正好能吃到这波红利。建议新客立减设置<strong>10-12元</strong>,力度稍微大一点,能从平台的新用户流量里抢到更多订单。平台推广期一般持续1-2个月,这段时间是您扩大新客基数的好机会。我们会跟进平台的推广节奏,及时调整您的新客立减策略。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:品牌扩张期拉新策略</div>
+                <div class="script-content">您现在准备开第二家店了,新店位置还不错。建议两家店同时开启新客立减,新店力度大一些<strong>15元</strong>,老店保持<strong>8-10元</strong>。这样能快速把老店周边的新客和新店周边的新客都覆盖到,加快品牌在区域内的渗透。我们看过连锁品牌的数据,扩张期用新客立减配合,新店的启动速度能提升40%以上,老店的新客增长也会受益于品牌曝光。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:季节性新客开发</div>
+                <div class="script-content">现在开学季,您店铺周边的大学城涌入了一大批新生,这些都是潜在新客。建议您在开学季开启一个力度比较大的新客立减活动,比如<strong>新客减12元</strong>,针对性地吸引这批学生新客。学生群体一旦形成消费习惯,复购率会很高,而且会在同学之间传播。我们测算过,开学季抓住新生这波流量,能为您全年的单量打下很好的基础。</div>
+            </div>
+
+            <h3 class="subsection-title">3. 与其他活动组合场景</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:新客立减+满减组合</div>
+                <div class="script-content">老板,建议您把新客立减和满减组合起来用。比如<strong>新客立减10元+满40减8</strong>,新客下单既能享受立减,又能叠加满减,总优惠力度达到18元。这种组合对新客的吸引力特别大,转化率会明显高于单独开一种活动。我们测算过,组合活动的新客转化率能提升50%以上,而且因为门槛是40块,客单价也能保证。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:新客立减+减配组合</div>
+                <div class="script-content">建议您<strong>新客立减8元+减配5元</strong>,这两个活动一起开,新客能同时享受立减优惠和配送费减免,综合优惠力度很大。关键是这两个活动在列表页都会显示标签,您的店铺会有"新客立减"和"减配送费"两个标识,在众多店铺里非常显眼。我们分析过,这种组合能让您的新客点击率提升60%以上,进店转化率也会明显改善。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:新客立减+品类券组合</div>
+                <div class="script-content">您可以用<strong>新客立减10元</strong>作为门店级优惠,再针对您的招牌菜品设置<strong>品类券满20减5</strong>。新客下单的时候,既能用立减优惠,又能用品类券,同时还能引导新客尝试您的招牌菜品。这种组合既控制了成本(品类券只针对特定商品),又突出了产品特色。我们正在帮您梳理哪些商品适合做品类券,配合新客立减能达到最好的推广效果。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:新客立减+会员卡组合</div>
+                <div class="script-content">建议您在新客立减活动里植入会员卡引导。新客领取立减优惠下单后,系统自动推荐您的会员卡,比如<strong>充50送10</strong>。新客因为第一单体验好,会有一定比例愿意充值办卡。这样您不仅获得了新客,还能通过会员卡把新客锁定成长期用户。我们测算过,这种转化漏斗能让新客的长期价值提升3-4倍。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:新客立减+精准营销组合</div>
+                <div class="script-content">老板,您可以先用新客立减吸引新客下单,然后通过精准营销持续触达他们。新客下单后,您可以设置新客成长计划,第2单发<strong>5元券</strong>,第3单发<strong>8元券</strong>,引导新客持续复购。这种组合能显著提升新客的留存率和复购率。我们正在帮您设计这个新客转化路径,让新客不只是下一单,而是能转化成稳定的老客户。</div>
+            </div>
+        </section>
+
+        <!-- 第四章:集点返券活动话术 -->
+        <section id="section-4" class="section-card">
+            <h2 class="section-title">四、集点返券活动话术</h2>
+
+            <h3 class="subsection-title">1. 复购促进与用户留存</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:老客复购频次提升</div>
+                <div class="script-content">老板,您现在老客占比60%,但复购频次不高,平均一个月才下2单。建议您开启集点返券活动,比如<strong>集3次送10元券</strong>,引导老客提高下单频率。顾客为了集满点数拿券,会主动增加下单次数。我们分析过类似店铺的数据,开启集点返券后,老客的月均下单频次能从2次提升到4-5次,复购率明显改善。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:用户粘性长期培养</div>
+                <div class="script-content">集点返券是个长期培养用户粘性的好工具。您可以设置<strong>集5次送15元券</strong>,周期设置成一个月,让顾客在一个月内持续关注您的店铺。顾客每下一单就集一个点,看着点数一点点积累,会有成就感,同时也会提醒他们继续下单。这种游戏化的机制比单纯的优惠更能留住顾客。我们正在帮您设计集点返券的具体方案,让老客变成铁杆粉丝。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:流失用户召回配合</div>
+                <div class="script-content">老板,您有一批老客最近一个月没下单了,属于流失风险用户。建议您用集点返券把他们召回来。可以设置<strong>集2次送8元券</strong>,门槛低一些,让他们容易完成。同时配合精准营销推送,告诉这些用户"再下2单就能领8元券",激发他们回来下单的动力。我们测算过,这种组合策略能让流失用户的召回率提升40%以上。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:品牌忠诚度建设</div>
+                <div class="script-content">集点返券不只是促销工具,更是品牌忠诚度建设的手段。您可以设置一个长期的集点计划,比如<strong>集10次送30元券</strong>,让顾客感觉到持续在您这里消费是有价值的。这种长期绑定能让顾客在选店的时候优先考虑您,因为他们在您这里有"投入",放弃了可惜。我们正在设计这个长期集点方案,帮您构建稳定的用户基本盘。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:竞争壁垒构建</div>
+                <div class="script-content">从您商圈的情况看,大部分店铺都是单次促销,没有长期的用户运营机制。您用集点返券能形成差异化竞争优势。顾客在您这里集了点,即使其他店有促销,他们也倾向于继续在您这里下单把点数集满。这种用户粘性是竞争对手短期促销无法打破的。我们建议您把集点返券作为长期战略,构建自己的用户护城河。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 集点周期与奖励设计</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:短周期高频激励</div>
+                <div class="script-content">老板,建议您设置短周期的集点返券,比如<strong>一周内集3次送8元券</strong>。这种短周期能快速刺激复购,顾客看到一周就能完成,参与意愿会很强。特别适合快餐品类,本来消费频次就高,一周3次不难达到。我们测算过,短周期集点返券的完成率能达到45%左右,比长周期的完成率高一倍。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:中长周期忠诚培养</div>
+                <div class="script-content">如果您想培养长期忠诚用户,可以设置中长周期的集点返券。比如<strong>30天内集8次送20元券</strong>,这个设置能让顾客在整个月都保持对您店铺的关注。虽然完成率会低一些,但完成的都是高价值用户,他们的长期贡献会很大。我们建议您同时设置短中长三种周期的集点计划,覆盖不同消费频次的用户群体。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:阶梯式奖励设计</div>
+                <div class="script-content">建议您采用阶梯式的集点奖励。比如<strong>集3次送5元券,集5次送10元券,集10次送25元券</strong>。这种设置能让不同频次的顾客都有获得感,低频顾客能拿到5元券,高频顾客能拿到25元券。阶梯式奖励能最大化激励效果,让每个顾客都觉得有奔头。我们正在根据您的用户消费分布,设计最优的阶梯奖励方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:点数与券额匹配策略</div>
+                <div class="script-content">老板,集点返券的点数和券额要匹配您的客单价。您现在客单价30块,建议<strong>集4次送12元券</strong>,相当于顾客消费120块返12块,返券比例10%。这个比例既有吸引力,成本也可控。如果券额太低顾客没动力,太高您成本承受不了。我们已经帮您算过,这个返券比例能实现促销效果和成本控制的平衡。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:限时加速集点策略</div>
+                <div class="script-content">建议您定期推出限时加速集点活动。比如平时集5次送券,周末搞活动<strong>"本周末每单计2点"</strong>,这样顾客周末下2-3单就能快速集满。这种限时加速能在特定时段刺激消费,同时也给集点活动增加新鲜感和话题性。我们会根据您的经营节奏,定期帮您策划这种加速集点活动。</div>
+            </div>
+
+            <h3 class="subsection-title">3. 与其他营销工具联动</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:集点返券+满减组合</div>
+                <div class="script-content">老板,建议您把集点返券和满减活动结合起来。顾客下单时享受满减优惠,同时积累集点。比如<strong>满40减8</strong>的订单,既能减8块,又能集1个点。这种组合让顾客在每次下单时都能获得即时优惠(满减)和远期激励(集点),双重刺激效果更好。我们测算过,这种组合能让客户的月均消费次数提升50%以上。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:集点返券+新客立减组合</div>
+                <div class="script-content">您可以用集点返券把新客转化成老客。新客第一单用立减优惠吸引进来,下单后自动加入集点计划,比如<strong>再下2单就能领8元券</strong>。这样新客有动力继续下单,从尝试用户转化成复购用户。我们分析过,这种新客转化路径能让新客的30天留存率从20%提升到45%左右。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:集点返券+精准营销组合</div>
+                <div class="script-content">建议您用精准营销配合集点返券。比如顾客集了2个点还差1个点就能领券,您可以通过精准营销推送<strong>"再下1单即可领取10元券"</strong>,这种精准触达能有效促成转化。我们会帮您设置自动化的营销触发机制,根据顾客的集点进度自动推送提醒,提升集点计划的完成率。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:集点返券+会员体系组合</div>
+                <div class="script-content">您可以把集点返券植入会员体系。普通用户<strong>集5次送券</strong>,会员用户<strong>集3次就送券</strong>,或者会员用户集点速度是普通用户的1.5倍。这种差异化能刺激用户开通会员,同时会员的集点优势又能提升会员的复购频次。我们正在帮您设计这个会员+集点的组合方案,构建完整的用户成长体系。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:集点返券+节日活动组合</div>
+                <div class="script-content">建议您在节日期间推出特殊的集点活动。比如端午节期间,<strong>每单可集2点</strong>(平时1点),同时集点奖励加码,<strong>集3次送15元券</strong>(平时送10元)。这种节日加码能刺激顾客在节日期间集中消费,同时也为您的节日促销增加差异化元素。我们会提前帮您策划各个节日的集点加码方案。</div>
+            </div>
+        </section>
+
+        <!-- 第五章:下单返券活动话术 -->
+        <section id="section-5" class="section-card">
+            <h2 class="section-title">五、下单返券活动话术</h2>
+
+            <h3 class="subsection-title">1. 即时复购刺激</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:下单即返激发复购</div>
+                <div class="script-content">老板,下单返券是促进复购最直接的工具。顾客这一单完成后,立即获得一张下次可用的优惠券,比如<strong>下单返8元券,有效期7天</strong>。顾客手里有券,就会惦记着在有效期内再来下一单。我们分析过数据,下单返券能让顾客的7天复购率从25%提升到50%以上,效果非常明显。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:高频品类持续刺激</div>
+                <div class="script-content">您这种快餐品类本来消费频次就高,下单返券特别适合。可以设置<strong>每单返5元券,有效期3天</strong>,让顾客保持高频下单的习惯。3天有效期刚好卡在下一次用餐需求上,顾客会因为券快过期了主动下单。这种持续刺激能把您的店铺变成顾客的日常选择。我们正在帮您设计这个高频返券方案,让老客形成固定的消费习惯。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:客单价提升联动</div>
+                <div class="script-content">建议您返券金额设置得稍微高一点,比如<strong>返10元券,但使用门槛设置成满35才能用</strong>。这样顾客下次使用券的时候,为了能用上这10元券,会主动把客单金额凑到35块以上。既促进了复购,又提升了客单价,一举两得。我们测算过,这种设置能让使用返券的订单客单价比平均水平高20%左右。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:新老客差异化返券</div>
+                <div class="script-content">您可以对新老客设置不同的返券力度。老客<strong>每单返5元券</strong>,新客<strong>第一单返12元券,第二单返8元券,第三单开始返5元券</strong>。这种阶梯式返券,既能激励新客快速完成前几单,又能保持老客的持续复购。我们会帮您在后台设置这个差异化返券规则,让新客和老客都有合适的激励。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:返券核销率优化</div>
+                <div class="script-content">老板,返券不是发出去就行了,还要关注核销率。建议您返券有效期设置<strong>3-5天</strong>,太长了顾客会忘记,太短了来不及用。券额设置在您平均满减金额的1.5倍左右,比如平时满减5块,返券就给<strong>8块</strong>,让顾客感觉到返券更实惠。我们会持续监控您的返券核销率,根据数据及时调整策略,确保返券的投入产出比最优。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 组合营销策略</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:下单返券+满减组合</div>
+                <div class="script-content">建议您把下单返券和满减组合使用。顾客下单时享受<strong>满40减8</strong>的满减优惠,订单完成后再获得一张<strong>8元返券</strong>。这样顾客这一单享受了优惠,下一单还有券可用,形成持续的促销循环。我们测算过,这种组合能让顾客的月均下单次数提升60%以上,效果比单独使用任何一种活动都要好。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:下单返券+会员权益组合</div>
+                <div class="script-content">您可以把返券和会员权益结合。普通用户<strong>每单返5元券</strong>,会员用户<strong>每单返8元券</strong>,会员的返券力度更大。这种差异化能刺激用户开通会员,同时会员享受更高的返券,复购意愿也会更强。我们正在帮您设计这个会员返券体系,让会员真正感受到特权价值。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:下单返券+品类推广组合</div>
+                <div class="script-content">老板,您可以用返券推广特定品类。比如顾客购买了主餐,返一张针对饮品的<strong>5元券</strong>;购买了饮品,返一张针对甜点的<strong>3元券</strong>。这种交叉返券能引导顾客尝试不同品类,提升品类渗透率。我们会分析您的商品结构,设计最优的交叉返券方案,让您的各个品类都能带动起来。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:下单返券+节日促销组合</div>
+                <div class="script-content">节假日可以加大返券力度。比如平时返5元券,端午节期间<strong>返12元券</strong>,让节日的促销效果延续到节后。顾客节日下单拿到12元券,节后还会回来使用,这样节日促销的影响周期就延长了。我们会提前帮您策划各个节日的返券加码方案,让节日促销的效果最大化。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:下单返券+精准推送组合</div>
+                <div class="script-content">建议您用精准营销配合返券使用。顾客获得返券后,在券快过期前1-2天,自动推送提醒<strong>"您有8元优惠券即将过期"</strong>。这种精准提醒能大幅提升券的核销率。我们会帮您设置自动化的推送触发机制,确保每张返券都得到充分利用,不浪费您的促销成本。</div>
+            </div>
+
+            <h3 class="subsection-title">3. 成本控制与效果优化</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:返券成本精准测算</div>
+                <div class="script-content">老板,返券成本要算清楚。假设您平均每单返6元券,核销率40%,那单均返券成本就是2.4元。但这2.4元带来的是老客的再次下单,客单价30块,毛利率50%,单均毛利15块。<strong>投入2.4元换回15块毛利</strong>,这个投入产出比是非常划算的。我们已经帮您建好了返券成本模型,会定期给您分析投入产出情况。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:返券力度动态调整</div>
+                <div class="script-content">建议您根据经营阶段动态调整返券力度。新店期或促销期,返券力度可以大一些,比如<strong>返12元</strong>;稳定经营期,返券降到<strong>6-8元</strong>。淡季可以加大返券力度刺激消费,旺季可以适当降低返券节省成本。我们会根据您的实际经营数据,建议您在不同阶段使用不同的返券策略。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:返券门槛策略优化</div>
+                <div class="script-content">返券可以分档设置使用门槛。比如<strong>满20返3元券无门槛,满40返8元券门槛满30可用,满60返15元券门槛满50可用</strong>。这种分档设置既能覆盖不同消费水平的顾客,又能通过门槛控制返券成本。我们测算过,分档返券的整体成本比统一返券能节省20%左右。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:返券有效期精细管理</div>
+                <div class="script-content">返券有效期要根据品类特性设置。快餐品类消费频次高,有效期设<strong>3天</strong>就够;火锅甜品品类消费频次低,有效期可以设<strong>7-10天</strong>。有效期太短顾客来不及用会感觉不好,有效期太长顾客会拖延甚至忘记。我们会根据您店铺的实际复购周期,建议最合适的返券有效期。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:返券数据监控优化</div>
+                <div class="script-content">我们会持续监控您的返券数据:发券量、核销量、核销率、带动订单数、投入产出比。根据这些数据及时调整返券策略。比如核销率低于30%说明券额吸引力不够或有效期不合理,核销率高于60%说明券额可能设置太高了成本浪费。我们会根据数据给您最优的返券优化建议。</div>
+            </div>
+        </section>
+        <!-- 第六章:精准营销话术 -->
+        <section id="section-6" class="section-card">
+            <h2 class="section-title">六、精准营销话术</h2>
+
+            <h3 class="subsection-title">1. 人群分层运营策略</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:新客拉新转化</div>
+                <div class="script-content">老板,饿了么后台能识别出潜在顾客,就是那些收藏了您店铺或者加购了商品但没下单的人。建议您针对这部分人群推送新客券,比如推<strong>10元券门槛满25可用</strong>,把这些高意向的潜客转化成首单。我们看过数据,这种精准推送的转化率能达到18-22%,比盲目发券效果好太多了。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:新客留存培养</div>
+                <div class="script-content">您最近30天的新客有120个,但只有30%下了第二单。建议您针对这些新客推送留存券,比如<strong>"新客专享第二单立减8元"</strong>,刺激他们快速完成第二单。新客前三单是关键培养期,只要他们完成了前三单,后续留存率会大幅提升。我们正在帮您设计这个新客成长计划,让新客转化率提升到50%以上。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:老客提频激活</div>
+                <div class="script-content">您有一批老客,月均下单2次,消费很稳定但频次不够高。建议您针对这部分人推送提频券,比如<strong>"本周专享第二单减5元"</strong>,鼓励他们增加下单频次。老客的获取成本是0,提升他们的消费频次是最划算的增长方式。我们测算过,老客提频能让您的月单量提升20-30%,而且几乎没有额外获客成本。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:流失用户召回</div>
+                <div class="script-content">老板,您有80多个顾客已经超过60天没下单了,这些是流失用户。建议您针对他们推送召回券,力度要大一些,比如推<strong>15元券</strong>,唤起他们对您店铺的记忆。流失用户的召回成本远低于获取新客,如果能召回30%,相当于白捡了20多个老客回来。我们会帮您定期筛选流失用户,设计召回方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:会员专属关怀</div>
+                <div class="script-content">您的会员用户有50多个,这是最高价值的群体。建议您定期给会员推送专属福利,比如<strong>"会员专享满30减10"</strong>,让会员真正感受到特权。会员的生命周期价值是普通用户的3-5倍,值得用更好的福利去维护。我们正在帮您设计会员专属的营销计划,让会员的复购率和客单价都能提升。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 触达时机与内容设计</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:黄金时段触达</div>
+                <div class="script-content">精准营销的推送时间很关键。建议您在用餐前1-2小时推送,午餐时段<strong>10-11点</strong>推送,晚餐时段<strong>16-17点</strong>推送。这个时候顾客开始考虑吃什么,看到您的优惠推送,下单概率最高。我们分析过,黄金时段的推送打开率能达到40%,转化率是其他时段的2倍以上。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:内容文案优化</div>
+                <div class="script-content">推送文案要简洁有吸引力。比如<strong>"您有10元券即将过期,今日下单立减!"</strong>比"尊敬的顾客,我们为您准备了优惠活动"效果好得多。文案要突出优惠力度、紧迫性和行动指令。我们会帮您优化每次推送的文案,让打开率和转化率都最大化。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:场景化推送触发</div>
+                <div class="script-content">建议您设置场景化的自动推送。比如顾客连续3天没下单,自动推送<strong>"好久不见,送您8元券"</strong>;顾客券快过期了,自动推送<strong>"您的10元券今天到期"</strong>;下雨天自动推送<strong>"雨天特惠,配送费全免"</strong>。这种场景化推送命中率特别高。我们会帮您设置这些自动化触发规则。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:个性化内容推荐</div>
+                <div class="script-content">根据顾客的历史订单推送个性化内容。比如顾客经常点米饭套餐,就推送<strong>"您喜欢的xx套餐今日特惠"</strong>;顾客爱点饮品,就推送<strong>"新品奶茶上线,首杯5折"</strong>。这种个性化推送比群发效果好3-4倍。我们正在分析您顾客的消费偏好,准备做个性化推送方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:频次控制避免骚扰</div>
+                <div class="script-content">老板,精准营销要控制频次,不能天天推送,否则顾客会屏蔽。建议高频用户<strong>每周推1-2次</strong>,低频用户<strong>每月推2-3次</strong>,流失用户可以多推一些。要让顾客感觉每次推送都是有价值的信息,而不是骚扰。我们会帮您设置推送频次规则,既保证触达效果,又不会引起顾客反感。</div>
+            </div>
+
+            <h3 class="subsection-title">3. 效果评估与优化</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:数据监控指标体系</div>
+                <div class="script-content">我们会监控您精准营销的关键数据:推送人数、打开率、点击率、转化率、带动订单数、ROI。这些数据能直观反映每次营销活动的效果。比如推送1000人,打开率35%,转化率8%,带动80单,<strong>投入产出比1:5</strong>。我们会定期给您分析这些数据,找出优化方向。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:AB测试优化方案</div>
+                <div class="script-content">建议您用AB测试优化营销效果。比如对同一人群,A组推送<strong>10元券</strong>,B组推送<strong>8元券+减配组合</strong>,看哪种方案转化率更高、成本更低。通过不断测试,找出最优的营销方案。我们会帮您设计和执行这些AB测试,用数据驱动营销优化。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:人群包效果对比</div>
+                <div class="script-content">定期对比不同人群包的营销效果。比如新客转化成本是多少,老客提频成本是多少,流失召回成本是多少。把预算重点投入到ROI最高的人群包上。我们会每月给您做一次人群包效果分析报告,帮您优化预算分配。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:券额与转化率平衡</div>
+                <div class="script-content">券额不是越高越好,要找到转化率和成本的平衡点。比如8元券转化率12%,10元券转化率15%,12元券转化率16%。虽然12元券转化率最高,但综合成本,可能<strong>10元券的ROI最优</strong>。我们会帮您测算不同券额的投入产出比,找到最优方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:长期效果追踪</div>
+                <div class="script-content">精准营销要看长期效果。比如您这个月给新客推送了200张券,当月转化了40单,看起来转化率20%。但这40个新客在后续三个月又带来了80单复购,这才是真正的价值。我们会帮您追踪营销活动的长期效果,评估每个人群包的生命周期价值,而不只是看短期转化。</div>
+            </div>
+        </section>
+
+        <!-- 第七章:斗金推广话术 -->
+        <section id="section-7" class="section-card">
+            <h2 class="section-title">七、斗金推广话术</h2>
+
+            <h3 class="subsection-title">1. 店铺质量分优化</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:质量分核心要素讲解</div>
+                <div class="script-content">老板,斗金推广的排名不只看出价,还要看店铺质量分。质量分由<strong>进店转化率、下单转化率、复购率、用户评分</strong>这些核心指标决定。您现在质量分在商圈排第8位,主要是进店转化率有点低,只有5.2%,商圈平均是7.5%。建议我们先优化店铺基础,把转化率提上来,质量分上去了,同样的出价排名能往前提好几位。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:进店转化率提升策略</div>
+                <div class="script-content">您店铺的进店转化率偏低,说明顾客点进来了但没下单。我们分析了下,可能是首图不够吸引人,满减力度在商圈里也不算突出。建议我们先优化店铺首图,突出招牌菜品和优惠信息,同时把满减力度从<strong>满40减6调到满40减8</strong>。这些基础优化做好了,进店转化率能提升2-3个百分点,质量分就上去了。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:用户评分维护方案</div>
+                <div class="script-content">您店铺评分4.3分,商圈平均4.6分,这个评分在拉低质量分。评分主要受出餐速度、菜品质量、包装完整度影响。建议您在备餐环节多注意下,特别是高峰期要保证出餐速度。同时可以在包装里放张小卡片,引导顾客给好评。<strong>评分每提升0.1分,质量分能有明显改善</strong>。我们会持续跟进您的评分情况。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:复购率提升联动</div>
+                <div class="script-content">您店铺复购率28%,还有提升空间。建议您开启集点返券或下单返券活动,提升老客的复购频次。复购率是质量分的重要指标,复购率高说明顾客认可您的店铺,平台会给更高的质量权重。我们测算过,<strong>复购率从28%提升到35%,质量分能提升10-15个点</strong>,这对斗金推广的效果改善很明显。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:质量分与出价平衡</div>
+                <div class="script-content">老板,<strong>店铺价值=质量分×出价</strong>,这是斗金的核心公式。您现在质量分70分,出价1.2元,店铺价值84。商圈排名靠前的店铺质量分85,出价1.0元,店铺价值也是85。所以您要么提高出价到1.25元,要么把质量分提升到85分,才能跟他们竞争。我们建议您两手抓,既优化质量分,又适当提高出价,这样排名改善最明显。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 出价策略与成本控制</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:首次出价保守策略</div>
+                <div class="script-content">老板,您第一次开斗金推广,建议出价保守一点,从系统推荐价的<strong>50-60%</strong>开始试。比如系统推荐1.6元,您可以先出<strong>0.9元</strong>,观察一周数据。如果曝光量和点击量还可以,就保持这个出价;如果太少,再逐步往上调。我们要先摸清您店铺在当前质量分下的合理出价区间,避免一上来就出价太高浪费预算。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:分时段出价优化</div>
+                <div class="script-content">建议您午晚高峰时段(11-13点、17-19点)出价高一些,比如<strong>1.3元</strong>,因为这时候流量大、转化率高,值得多花点推广费。其他时段可以降到<strong>0.8元</strong>,保持基本曝光就行。分时段出价能让您的预算花在刀刃上,整体ROI会比统一出价好30%左右。我们正在帮您配置这个分时段出价方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:竞价策略动态调整</div>
+                <div class="script-content">斗金推广是实时竞价的,您的出价要根据竞争情况动态调整。我们会每天监控您的排名位置,如果发现某个时段排名掉出前10了,就及时提高出价;如果排名稳定在前5,可以试探性降低出价,看能不能在保持排名的情况下降低成本。这种动态调整需要持续监控和优化。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:预算与出价匹配</div>
+                <div class="script-content">您现在日预算100元,出价1.2元,按平均点击率3%计算,每天能获得大约<strong>80次点击</strong>。如果您想增加曝光,可以提高预算到150元;如果想提高排名,可以提高出价到1.5元。预算和出价要配合着调整,单独调一个效果不明显。我们会根据您的增长目标,给您建议最优的预算和出价组合。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:成本控制红线设定</div>
+                <div class="script-content">老板,推广成本要算清楚。您客单价30块,毛利率40%,单均毛利12块。如果单均推广成本超过6块,ROI就不划算了。建议您设定一个成本红线,<strong>单均推广成本控制在4-5块以内</strong>。如果超了,要么优化质量分降低点击成本,要么降低出价。我们会实时监控您的单均成本,确保推广是赚钱的。</div>
+            </div>
+
+            <h3 class="subsection-title">3. 效果评估与优化</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:关键数据指标监控</div>
+                <div class="script-content">我们会每天监控您斗金推广的核心数据:曝光量、点击量、点击率、进店转化率、下单转化率、单均成本、ROI。这些数据能全面反映推广效果。比如今天曝光2000次,点击60次,点击率3%,带动18单,单均成本3.5元,<strong>ROI 1:4.2</strong>。我们会把这些数据整理成日报发给您。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:ROI达标优化方向</div>
+                <div class="script-content">您现在斗金推广的ROI是1:2.8,也就是花1块钱推广费带来2.8块营收。这个ROI还需要优化,理想状态是<strong>1:4以上</strong>才划算。优化方向有三个:一是降低点击成本(优化质量分或降低出价),二是提高转化率(优化店铺页面和活动),三是提升客单价(满减设置和商品组合)。我们会分阶段推进这些优化。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:竞品对比分析</div>
+                <div class="script-content">我们定期分析您商圈里斗金推广做得好的竞品。比如排名第一的那家店,出价1.1元,质量分90,进店转化率9.5%。您现在出价1.2元,质量分70,进店转化率5.2%。差距主要在质量分和转化率上。我们会拆解竞品的优势在哪里,有哪些是您可以学习和超越的,制定针对性的竞争策略。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:流量质量评估</div>
+                <div class="script-content">斗金带来的流量质量怎么样,要看下单转化率和复购率。如果下单转化率低,说明流量精准度不够,可能是推广定向设置有问题;如果下单转化率正常但复购率低,说明流量质量还可以,但顾客体验需要改善。我们会分析流量质量数据,确保推广带来的是高价值用户。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:推广周期与节奏控制</div>
+                <div class="script-content">斗金推广不建议天天开,成本太高。建议您每周集中开<strong>3-4天</strong>,选在订单量本来就高的时段,用推广锦上添花。比如周一到周四开推广冲单量,周末关掉推广靠自然流量。这种节奏能让推广效果最大化,成本也可控。我们会根据您的经营节奏,制定最优的推广排期。</div>
+            </div>
+        </section>
+
+        <!-- 第八章:推广魔方话术 -->
+        <section id="section-8" class="section-card">
+            <h2 class="section-title">八、推广魔方话术</h2>
+
+            <h3 class="subsection-title">1. 三大推广模式选择</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:列表页推广模式详解</div>
+                <div class="script-content">老板,推广魔方的列表页推广,就是让您的店铺在商圈列表的前几位展示,带"广告"标识。这个位置曝光量最大,特别适合您这种需要快速提升单量的阶段。计费方式是按曝光收费,<strong>每千次曝光15-25元</strong>不等,比斗金推广的点击付费更容易控制成本。我们建议您先从列表页推广开始,把曝光量和品牌认知度打出来。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:搜索推广模式应用</div>
+                <div class="script-content">如果您的店铺在某些关键词上有优势,比如<strong>"麻辣烫""黄焖鸡"</strong>这种品类词,建议您开启搜索推广。顾客搜索这些词的时候,您的店铺会出现在搜索结果的前几位。搜索推广的流量精准度特别高,因为顾客是主动搜索,下单意向很强。我们分析过,搜索推广的转化率能达到列表页推广的2-3倍。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:开屏推广高曝光策略</div>
+                <div class="script-content">开屏推广是用户打开饿了么APP首页时的大图展示,视觉冲击力最强,适合新店开业或者重大促销活动。一次开屏推广能覆盖您商圈内<strong>80%以上的活跃用户</strong>,品牌曝光效果立竿见影。建议您在新店开业第一周或者做大型促销活动时使用开屏推广,配合高力度的新客立减,能快速打开市场。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:组合推广策略设计</div>
+                <div class="script-content">建议您不要单独使用一种推广模式,而是组合使用效果更好。比如日常用<strong>列表页推广</strong>保持基础曝光,午晚高峰加开<strong>搜索推广</strong>精准截流,每月1-2次<strong>开屏推广</strong>做品牌爆破。这种组合能让您在不同场景下都有曝光,整体推广效果会比单一模式好50%以上。我们正在帮您设计这个组合推广方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:推广模式切换时机</div>
+                <div class="script-content">不同经营阶段适合不同的推广模式。新店期建议<strong>开屏+列表页组合</strong>,快速打开知名度;成长期建议<strong>列表页+搜索推广</strong>,在保持曝光的同时提升精准流量;成熟期可以降低推广投入,只在促销活动时开启推广。我们会根据您店铺的发展阶段,建议最合适的推广模式。</div>
+            </div>
+
+            <h3 class="subsection-title">2. 投放策略与预算控制</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:日预算合理设定</div>
+                <div class="script-content">老板,推广魔方的预算要根据您的营收目标来定。比如您现在日均30单,客单价30块,日营收900元。如果想把单量提升到50单,需要增加20单,按10%的转化率算,需要200次进店,按3%的点击率算,需要6600次曝光。列表页推广千次曝光20元,总预算就是132元。我们帮您算过,<strong>日预算150元</strong>左右能达到您的增长目标。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:分时段预算分配</div>
+                <div class="script-content">建议您把预算重点投放在午晚高峰时段。比如日预算150元,午高峰11-13点分配<strong>50元</strong>,晚高峰17-19点分配<strong>70元</strong>,其他时段分配<strong>30元</strong>。高峰时段流量大、转化率高,值得投入更多预算。这种分时段预算分配能让ROI提升30-40%。我们会帮您在后台配置这个分时段预算方案。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:竞价策略动态优化</div>
+                <div class="script-content">推广魔方虽然是CPM按曝光付费,但出价高低会影响曝光频次和展示位置。建议您从系统推荐价的<strong>70%</strong>开始试,观察一周数据。如果曝光量足够、效果不错,可以保持这个出价;如果曝光量不够,再逐步提高出价。我们会每天监控您的曝光数据,根据效果动态调整出价策略。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:ROI目标与成本控制</div>
+                <div class="script-content">您的推广目标ROI应该设定在<strong>1:3.5以上</strong>才划算。也就是投100元推广费,至少要带来350元营收。如果ROI低于这个标准,要么是转化率不够需要优化店铺,要么是成本太高需要降低出价。我们会每天计算您的推广ROI,确保每一分推广费都花得值。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:推广节奏与排期规划</div>
+                <div class="script-content">推广魔方不建议365天不停地开,成本承受不了。建议您每月集中推广<strong>10-15天</strong>,选在月初或者节假日这种消费旺季。平时靠自然流量+基础活动维持,推广期用大力度活动+高预算冲刺。这种节奏既能定期拉动增长,成本也可控。我们会帮您制定全年的推广排期规划。</div>
+            </div>
+
+            <h3 class="subsection-title">3. 效果监控与优化迭代</h3>
+
+            <div class="script-card">
+                <div class="script-title">话术1:核心数据指标追踪</div>
+                <div class="script-content">我们会实时监控您推广魔方的关键数据:曝光量、点击量、点击率CTR、进店转化率、下单转化率、带动订单数、单均推广成本、ROI。比如今天列表页推广曝光8000次,点击240次,CTR 3%,带动订单36单,单均成本4.2元,<strong>ROI 1:3.8</strong>。这些数据能清晰反映推广效果,我们会整理成日报发给您。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术2:创意素材AB测试</div>
+                <div class="script-content">推广魔方的展示创意很重要,建议您准备2-3版不同的素材做AB测试。比如A版突出<strong>"满40减12"</strong>,B版突出<strong>"新客立减15元"</strong>,看哪个版本的点击率更高。通过持续测试,找出最有吸引力的创意素材。我们会帮您设计这些测试方案,用数据驱动创意优化。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术3:人群定向精准优化</div>
+                <div class="script-content">推广魔方可以设置人群定向,比如性别、年龄、消费习惯等。建议您根据店铺特性精准定向。比如您是奶茶店,可以定向<strong>18-30岁女性</strong>;您是快餐店,可以定向<strong>上班族人群</strong>。精准定向能提升推广效率,避免把预算浪费在无效人群上。我们会分析您的用户画像,建议最优的定向设置。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术4:地域范围动态调整</div>
+                <div class="script-content">推广的地域范围要根据配送能力设置。如果您配送范围3公里,推广范围就设置<strong>3公里</strong>,不要设太大,否则很多曝光是无效的。如果某个区域的转化率特别高,可以加大这个区域的推广投放。我们会分析您不同区域的转化数据,优化地域投放策略。</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">话术5:竞品对标持续优化</div>
+                <div class="script-content">我们会定期分析商圈里推广做得好的竞品:他们用什么推广模式、预算多少、创意素材怎么设计、转化效果如何。找出他们的优势和您的差距,制定针对性的优化方案。比如竞品的创意突出<strong>"30分钟必达"</strong>,转化率很高,我们也可以在您的创意里强化配送时效承诺。持续对标优化,才能在推广竞争中保持优势。</div>
+            </div>
+        </section>
+
+        <!-- 第九章:活动推广组合建议 -->
+        <section id="section-9" class="section-card">
+            <h2 class="section-title">附录:饿了么活动推广组合建议</h2>
+
+            <h3 class="subsection-title">新店冷启动组合方案</h3>
+
+            <div class="script-card">
+                <div class="script-title">第一周:快速破零</div>
+                <div class="script-content"><strong>活动组合:</strong>新客立减15元+满减(满25减5)+减配5元+开屏推广+列表页推广<br><strong>核心目标:</strong>快速突破零单,积累第一批用户和评价,日单量达到10-15单</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">第二周:持续拉新</div>
+                <div class="script-content"><strong>活动组合:</strong>新客立减12元+满减(满30减6)+减配5元+列表页推广<br><strong>核心目标:</strong>保持拉新力度,提升好评数量,日单量达到20-30单</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">第三四周:平稳过渡</div>
+                <div class="script-content"><strong>活动组合:</strong>新客立减10元+满减(满30减7)+集点返券(3次送8元)+列表页推广<br><strong>核心目标:</strong>逐步过渡到正常经营,开始培养复购用户,日单量稳定在30-40单</div>
+            </div>
+
+            <h3 class="subsection-title">稳定经营期组合方案</h3>
+
+            <div class="script-card">
+                <div class="script-title">日常运营组合</div>
+                <div class="script-content"><strong>活动组合:</strong>满减(满40减8)+减配4元+下单返券(每单返5元)<br><strong>核心目标:</strong>保持基础竞争力,持续培养老客复购</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">午晚高峰加码</div>
+                <div class="script-content"><strong>活动组合:</strong>满减力度提升至满40减10+搜索推广开启<br><strong>核心目标:</strong>在高峰时段抢占更多流量,提升单量峰值</div>
+            </div>
+
+            <div class="script-card">
+                <div class="script-title">周末促销组合</div>
+                <div class="script-content"><strong>活动组合:</strong>满减(满40减12)+集点加倍(每单计2点)+斗金推广<br><strong>核心目标:</strong>利用周末消费高峰冲刺单量,提升周均业绩</div>
+            </div>
+
+            <h3 class="subsection-title">淡季促销组合方案</h3>
+
+            <div class="script-card">
+                <div class="script-title">活动组合策略</div>
+                <div class="script-content"><strong>活动组合:</strong>高额满减(满30减10)+新客立减12元+下单返券8元<br><strong>推广组合:</strong>列表页推广+搜索推广+精准营销推送<br><strong>时段策略:</strong>非高峰时段(14-17点)加大减配力度到8元<br><strong>核心目标:</strong>用高力度活动对冲淡季影响,保持单量稳定</div>
+            </div>
+
+            <h3 class="subsection-title">节假日冲刺组合方案</h3>
+
+            <div class="script-card">
+                <div class="script-title">节日爆发策略</div>
+                <div class="script-content"><strong>活动组合:</strong>满减加码(满40减15)+新客立减18元+集点返券加倍<br><strong>推广组合:</strong>开屏推广+列表页推广+斗金推广全开<br><strong>预算配置:</strong>推广预算提升到平时的3倍,集中在节日当天及前一天<br><strong>核心目标:</strong>抓住节日消费高峰,实现单量和营收的爆发式增长</div>
+            </div>
+
+            <h3 class="subsection-title">使用建议</h3>
+
+            <div class="script-card">
+                <div class="script-title">重要提示</div>
+                <div class="script-content">
+                    <strong>1. 灵活调整:</strong>根据老板提出的具体问题,选择对应场景的话术<br>
+                    <strong>2. 数据优先:</strong>话术中的具体数字(金额、档位、时间等)需结合实际店铺情况调整<br>
+                    <strong>3. 自然沟通:</strong>保持自然对话风格,避免生硬照搬话术内容<br>
+                    <strong>4. 组合运用:</strong>多个知识点可组合使用,提供综合解决方案<br>
+                    <strong>5. 持续优化:</strong>定期根据平台规则更新和实战效果优化话术内容
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-brand">呈尚策划</div>
+        <div class="footer-text">
+            饿了么活动推广专业话术手册 | 120+条实战话术<br>
+            助力店铺增长,实现业绩突破<br>
+            © 2025 呈尚策划 版权所有
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" onclick="scrollToTop()" aria-label="回到顶部">
+        ↑
+    </button>
+</body>
+</html>
